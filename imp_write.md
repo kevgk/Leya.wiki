@@ -1,4 +1,3 @@
-# imp_write
 ## Syntax
     imp_write(table, row, column, value)
 
