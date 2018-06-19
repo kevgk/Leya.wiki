@@ -37,3 +37,9 @@ Then everyone can access the api with overall permissions and in addition to tha
 
 ## Don´t want to use keys?
 If you don´t want to use authentification-keys, just leave the `$keys` variable empty, like it is, by default.
+
+## Adding keys
+Keys should have a length between 12-24 characters and can contain lower and uppercase letters and numbers.
+You can add symbols, but some special characters might break the function.
+
+After adding keys in the config.php file, you have to set a key in the improv3d.php file in `imp_key`.
