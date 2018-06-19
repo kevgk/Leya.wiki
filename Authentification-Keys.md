@@ -21,7 +21,7 @@ You can also add specific permissions to keys.
             'delete_row' => true
         ];
     ];
-Now users with key-number-one can do anything set in the $rights variable, but also "write" in this case.
+Now users with key-number-one can do anything set in the `$rights` variable, but also "write" in this case.
 So, the overall permissions from $rights get inherited and overwritten by key-permissions.
 This is very useful, for example to create admins.
 
