@@ -22,14 +22,14 @@ You can also add specific permissions to keys.
         ];
     ];
 Now users with key-number-one can do anything set in the `$rights` variable, but also "write" in this case.
-So, the overall permissions from $rights get inherited and overwritten by key-permissions.
+So, the overall permissions from `$rights` get inherited and overwritten by key-permissions.
 This is very useful, for example to create admins.
 
 ## ALLOW_UNAUTHENTICATED
 When you set one or multiple keys in your config.php, you cant access the api without a key.
-You can disable this behavior by setting "ALLOW_UNAUTHENTICATED" to true.
+You can disable this behavior by setting `ALLOW_UNAUTHENTICATED` to `true`.
 
 Then everyone can access the api with overall permissions and in addition to that, you can have special users, with more permissions.
 
 ## Don´t want to use keys?
-If you don´t want to use authentification-keys, just leave the $keys variable empty, like it is, by default.
+If you don´t want to use authentification-keys, just leave the `$keys` variable empty, like it is, by default.
