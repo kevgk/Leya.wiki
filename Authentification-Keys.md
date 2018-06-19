@@ -12,6 +12,7 @@ For example, you could assign one key per user.
 
 ## Individual permissions per key
 You can also add specific permissions to keys.
+
     $keys = [
         'key-number-one' => [
             'write' => true
