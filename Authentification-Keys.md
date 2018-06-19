@@ -15,14 +15,16 @@ For example, you could assign one key per user.
 ## Individual permissions per key
 You can also add specific permissions to keys.
 
-    $keys = [
-        'key-number-one' => [
-            'write' => true
-        ]
-        'key-number-two' => [
-            'delete_row' => true
-        ];
-    ];
+```php
+$keys = [
+    'key-number-one' => [
+        'write' => true
+    ],
+    'key-number-two' => [
+         'delete_row' => true
+     ];
+];
+```
 Now users with key-number-one can do anything set in the `$rights` variable, but also "write" in this case.
 So, the overall permissions from `$rights` get inherited and overwritten by key-permissions.
 This is very useful, for example to create admins.
