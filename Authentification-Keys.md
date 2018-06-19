@@ -2,10 +2,11 @@ Since version 0.6 you can add authentification-keys in your config.php.
 By using keys, you can implement user roles or different users.
 
 ## The basic use of keys
-    $keys = [
+```$keys = [
         'key-number-one',
         'key-number-two'
     ];
+```
 
 Now the api can only be accessed with one of these keys.
 For example, you could assign one key per user.
