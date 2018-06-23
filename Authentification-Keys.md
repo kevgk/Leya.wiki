@@ -44,4 +44,13 @@ You can add symbols, but some special characters might break the function.
 
 You can also use the `imp_generate_key` function to generate keys.
 
-After adding keys in the config.php file, you have to set a key in the improv3d.ahk file in `imp_key`.
+After adding keys in the config.php file, you have to set the key in your script.
+```autohotkey
+#include improv3d.ahk
+
+; set your server
+imp.server := "http://my-server.com/improv3d.php"
+
+; set the authentification-key
+imp.key := "my-secret-key"
+```
