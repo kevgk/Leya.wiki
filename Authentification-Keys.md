@@ -42,7 +42,7 @@ If you don´t want to use authentification-keys, just leave the `$keys` variable
 Keys should have a length between 12-24 characters and can contain lower and uppercase letters and numbers.
 You can add symbols, but some special characters might break the function.
 
-You can also use the `imp_generate_key` function to generate keys.
+You can also use the `imp.generateKey` function to generate keys.
 
 After adding keys in the config.php file, you have to set the key in your script.
 ```autohotkey
