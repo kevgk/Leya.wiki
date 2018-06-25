@@ -42,15 +42,15 @@ If you don´t want to use authentification-keys, just leave the `$keys` variable
 Keys should have a length between 12-24 characters and can contain lower and uppercase letters and numbers.
 You can add symbols, but some special characters might break the function.
 
-You can also use the `imp.generateKey` function to generate keys.
+You can also use the `leya.generateKey` function to generate keys.
 
 After adding keys in the config.php file, you have to set the key in your script.
 ```autohotkey
-#include improv3d.ahk
+#include leya.ahk
 
 ; set your server
-imp.server := "http://my-server.com/improv3d.php"
+leya.server := "http://my-server.com/leya.php"
 
 ; set the authentification-key
-imp.key := "my-secret-key"
+leya.key := "my-secret-key"
 ```
