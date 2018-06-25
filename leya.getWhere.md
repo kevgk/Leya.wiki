@@ -1,5 +1,5 @@
 ## Syntax
-    imp.getWhere(table, column, conditionColumn, operator, value)
+    leya.getWhere(table, column, conditionColumn, operator, value)
 
 ## Description
 Returns the value of one or multiple fields in the database, where the specified condition is true.
@@ -27,7 +27,7 @@ Returns the value of one or multiple fields in the database, where the specified
 ## Example
 ```autohotkey
 ; We are looking in the table "users" for the "name" column, where rank is less than 5
-lowPlayers := imp.getWhere("users", "name", "rank", "<", 5)
+lowPlayers := leya.getWhere("users", "name", "rank", "<", 5)
     
 ; show 3 players
 msgbox % lowPlayers[1] lowPlayers[2] lowPlayers[3]
