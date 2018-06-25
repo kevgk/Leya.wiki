@@ -1,5 +1,5 @@
 ## Syntax
-    imp.get(table, column, row)
+    leya.get(table, column, row)
 
 ## Description
 Reads a field from the database and returns the value.
@@ -9,5 +9,5 @@ Reads a field from the database and returns the value.
  - **-1** row doesn't exist
 
 ## Example
-    playerRank := imp.get("users", "improv3d", "rank")
+    playerRank := leya.get("users", "improv3d", "rank")
     msgbox, This player is rank %playerRank%
