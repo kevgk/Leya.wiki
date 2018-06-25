@@ -1,5 +1,5 @@
 ## Syntax
-    imp.set(table, row, column, value)
+    leya.set(table, row, column, value)
 
 ## Description
 Writes a value into the table.
@@ -9,4 +9,4 @@ Writes a value into the table.
 - **-1** Row doesn't exist
 
 ## Example
-    imp.set("users", "improv3d", "rank", "12")
+    leya.set("users", "improv3d", "rank", "12")
