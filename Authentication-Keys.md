@@ -1,4 +1,4 @@
-Since version 0.6 you can add authentification-keys in your config.php.
+Since version 0.6 you can add authentication-keys in your config.php.
 By using keys, you can implement user roles or different users.
 
 ## The basic use of keys
@@ -51,6 +51,6 @@ After adding keys in the config.php file, you have to set the key in your script
 ; set your server
 leya.server := "http://my-server.com/leya.php"
 
-; set the authentification-key
+; set the authentication-key
 leya.key := "my-secret-key"
 ```
